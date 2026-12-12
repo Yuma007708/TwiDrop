@@ -4,6 +4,10 @@ import SwiftUI
 struct TwiDropApp: App {
     @StateObject private var viewModel = TweetViewModel()
 
+    init() {
+        CrashReporting.configure()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()

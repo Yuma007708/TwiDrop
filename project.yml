@@ -14,6 +14,9 @@ options:
 packages:
   TwiDropKit:
     path: TwiDropKit
+  Sentry:
+    url: https://github.com/getsentry/sentry-cocoa
+    from: 9.37.0
 
 settings:
   base:
@@ -31,6 +34,8 @@ targets:
       - path: TwiDrop
     dependencies:
       - package: TwiDropKit
+      - package: Sentry
+        product: Sentry
       - target: ShareExtension
     settings:
       base:
